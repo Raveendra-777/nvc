@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Raleway:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 30% 8%;
+    --foreground: 45 30% 92%;
+
+    --card: 220 28% 12%;
+    --card-foreground: 45 30% 92%;
+
+    --popover: 220 28% 12%;
+    --popover-foreground: 45 30% 92%;
+
+    --primary: 42 55% 55%;
+    --primary-foreground: 220 30% 8%;
+
+    --secondary: 220 35% 18%;
+    --secondary-foreground: 45 30% 92%;
+
+    --muted: 220 25% 15%;
+    --muted-foreground: 220 15% 55%;
+
+    --accent: 42 55% 55%;
+    --accent-foreground: 220 30% 8%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 20% 20%;
+    --input: 220 20% 20%;
+    --ring: 42 55% 55%;
+
+    --radius: 0.5rem;
+
+    --gold: 42 55% 55%;
+    --gold-light: 42 60% 70%;
+    --gold-dark: 42 50% 40%;
+    --navy: 220 30% 8%;
+    --navy-light: 220 28% 14%;
+    --navy-medium: 220 35% 18%;
+
+    --sidebar-background: 220 28% 12%;
+    --sidebar-foreground: 45 30% 92%;
+    --sidebar-primary: 42 55% 55%;
+    --sidebar-primary-foreground: 220 30% 8%;
+    --sidebar-accent: 220 35% 18%;
+    --sidebar-accent-foreground: 45 30% 92%;
+    --sidebar-border: 220 20% 20%;
+    --sidebar-ring: 42 55% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer utilities {
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(42 60% 70%), hsl(42 55% 55%), hsl(42 50% 40%));
+  }
+
+  .border-gradient-gold {
+    border-image: linear-gradient(135deg, hsl(42 60% 70%), hsl(42 55% 55%)) 1;
+  }
+
+  .bg-gradient-navy {
+    background: linear-gradient(180deg, hsl(220 30% 8%) 0%, hsl(220 28% 14%) 100%);
+  }
+
+  .bg-gradient-card {
+    background: linear-gradient(135deg, hsl(220 28% 14%) 0%, hsl(220 35% 18%) 100%);
+  }
+
+  .shadow-gold {
+    box-shadow: 0 4px 30px -5px hsl(42 55% 55% / 0.15);
+  }
+
+  .shadow-gold-lg {
+    box-shadow: 0 10px 40px -10px hsl(42 55% 55% / 0.25);
+  }
+}
